@@ -23,6 +23,7 @@ export default async ({
   seriesTree,
   ordered = false,
   title = false,
+  pageTitle = false,
 }) => {
   return render({
     books,
@@ -30,5 +31,6 @@ export default async ({
     series: seriesTree,
     ordered,
     title,
+    pageTitle,
   });
 };

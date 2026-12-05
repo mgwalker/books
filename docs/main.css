@@ -74,6 +74,7 @@ header {
   display: flex;
   align-items: center;
   column-gap: 2rem;
+  box-sizing: border-box;
 }
 
 .grid {

@@ -147,6 +147,7 @@ const main = async () => {
           authors,
           seriesTree,
           title: `Books by ${author.name}`,
+          pageTitle: author.name,
         }),
       );
     }),
@@ -166,6 +167,7 @@ const main = async () => {
           authors,
           seriesTree,
           title: `${series.name} series`,
+          pageTitle: `${series.name} series`,
         }),
       );
     }),
@@ -187,6 +189,9 @@ const main = async () => {
           seriesTree,
           ordered: true,
           title: `${series.name} series`,
+          pageTitle: series.parent
+            ? `${series.parent} / ${series.name} series`
+            : `${series.name} series`,
         }),
       );
     }),
